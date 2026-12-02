@@ -112,7 +112,7 @@ Create an Amazon ECR repository.
 Example full ECR image URI:
 
 ```text
-315865595366.dkr.ecr.us-east-1.amazonaws.com/alegpt
+356816340198.dkr.ecr.sa-east-1.amazonaws.com/alegpt
 ```
 
 For GitHub Secrets, only save the repository name:
