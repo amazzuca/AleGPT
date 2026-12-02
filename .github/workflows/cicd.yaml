@@ -58,6 +58,7 @@ jobs:
           IMAGE_TAG: latest
         run: |
           IMAGE_URI="$ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG"
+          docker pull "$IMAGE_URI"
 
       - name: Stop and remove old container
         run: |
